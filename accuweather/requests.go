@@ -97,6 +97,10 @@ func (w *Weather) GetCurrentWeather(locationKey string) {
 	}
 
 	w.Globe.Time = int(currentTime) + w.Globe.Offset*3600
+
+	// The latest observation can still be from yesterday when we run right at midnight.
+	// Use the time shown on the Wii instead, so the daily forecasts start on the correct day.
+	w.LocalTime = time.Unix(int64(w.Globe.Time), 0).UTC().Format("2006-01-02T15:04:05") + w.LocalTime[19:]
 }
 
 func (w *Weather) Get5DayWeather(locationKey string) {
