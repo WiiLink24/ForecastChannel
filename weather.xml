@@ -25236,7 +25236,7 @@
     </city>
     <city jpn="宜蘭市" eng="Yilan" de="Yilan" fr="Yilan" es="Yilan" it="Yilan" nl="Yilan">
       <province jpn="宜蘭県" eng="Yilan County" de="Yilan" fr="Yilan" es="Yilan" it="Yilan" nl="Yilan" />
-      <longitude>21.787243</longitude>
+      <longitude>121.787243</longitude>
       <latitude>24.758147</latitude>
       <zoom1>1</zoom1>
       <zoom2>3</zoom2>
@@ -25311,10 +25311,10 @@
       <zoom1>1</zoom1>
       <zoom2>3</zoom2>
     </city>
-    <city jpn="晋城市" eng="Jincheng" de="Jincheng" fr="Jincheng" es="Jincheng" it="Jincheng" nl="Jincheng">
+    <city jpn="金城鎮" eng="Jincheng" de="Jincheng" fr="Jincheng" es="Jincheng" it="Jincheng" nl="Jincheng">
       <province jpn="金門県" eng="Kinmen County" de="Kinmen" fr="Kinmen" es="Kinmen" it="Kinmen" nl="Kinmen" />
-      <longitude>121.14524</longitude>
-      <latitude>22.738389</latitude>
+      <longitude>118.3206</longitude>
+      <latitude>24.4328</latitude>
       <zoom1>2</zoom1>
       <zoom2>3</zoom2>
     </city>
